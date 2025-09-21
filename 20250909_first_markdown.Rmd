@@ -5,16 +5,13 @@ date: 2025-09-11
 
 #output: word_document
 #output: pdf_document
-output:
-  html_document:
-    toc: true 
-    toc_float: true
-    code_folding: hide
+output: github_document
 ---
 
 I'm an R Markdown document! 
 ```{r}
 library(tidyverse)
+
 ```
 
 # Section 1
